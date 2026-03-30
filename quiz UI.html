@@ -1,0 +1,120 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App UI - Multiple Questions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 0;
+            margin: 0;
+        }
+
+        .quiz-container {
+            background: white;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 500px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .question-block {
+            margin-bottom: 25px;
+        }
+
+        .question {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .option {
+            display: block;
+            margin: 8px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .option:hover {
+            background-color: #f0f0f0;
+        }
+
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Quiz</h1>
+
+    <!-- Question 1 -->
+    <div class="question-block">
+        <div class="question">1. What is the capital of Pakistan?</div>
+        <label class="option"><input type="radio" name="q1"> Karachi</label>
+        <label class="option"><input type="radio" name="q1"> Lahore</label>
+        <label class="option"><input type="radio" name="q1"> Islamabad</label>
+        <label class="option"><input type="radio" name="q1"> Quetta</label>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question-block">
+        <div class="question">2. Which language is used for web development?</div>
+        <label class="option"><input type="radio" name="q2"> Python</label>
+        <label class="option"><input type="radio" name="q2"> JavaScript</label>
+        <label class="option"><input type="radio" name="q2"> C++</label>
+        <label class="option"><input type="radio" name="q2"> Java</label>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question-block">
+        <div class="question">3. Which one is a loop in JavaScript?</div>
+        <label class="option"><input type="radio" name="q3"> if</label>
+        <label class="option"><input type="radio" name="q3"> switch</label>
+        <label class="option"><input type="radio" name="q3"> for</label>
+        <label class="option"><input type="radio" name="q3"> function</label>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="question-block">
+        <div class="question">4. What does HTML stand for?</div>
+        <label class="option"><input type="radio" name="q4"> Hyper Trainer Marking Language</label>
+        <label class="option"><input type="radio" name="q4"> Hyper Text Markup Language</label>
+        <label class="option"><input type="radio" name="q4"> Hyper Text Marketing Language</label>
+        <label class="option"><input type="radio" name="q4"> Hyper Tool Multi Language</label>
+    </div>
+
+    <button type="button">Submit</button>
+</div>
+
+</body>
+<script src="app.js"></script>
+</html>
